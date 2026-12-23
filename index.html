@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Momo redesign case study</title>
-<meta name="description" content="A UI/UX case study about making the real price clear in momo, a Taiwanese shopping app.">
+<meta name="description" content="How I redesigned seven screens of momo, a Taiwanese shopping app, so the real price is easier to see.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#595959;--line:#dcdcdc;--field:#f3f3f3;--red:#c8102e}
@@ -50,12 +50,12 @@ figcaption{font-size:15px;font-weight:600;margin-bottom:10px}
 <div class="hero"><div class="in">
 <div class="say">
 <h1>Making the real price clear on momo</h1>
-<p>I redesigned seven screens of a Taiwanese shopping app, so that an international student can see what a phone really costs without asking a friend.</p>
-<p class="note">This is a concept project. It wasn’t made for momo and isn’t connected to the company.</p>
+<p>I usually have to ask a friend what I’ll really pay on momo, a shopping app in Taiwan. So I tried redesigning seven of its screens.</p>
+<p class="note">This is my own concept project, momo has nothing to do with it.</p>
 </div>
 <div class="phones"><img src="img/new-home.webp" alt="New Home screen with eight categories and three deals to swipe"><img src="img/new-product-top.webp" alt="New product page for the iPhone 18 Pro"><img src="img/new-bank.webp" alt="New bank rewards screen"></div>
 </div></div>
-<dl class="in facts"><div><dt>My part</dt><dd>Problem, research and design decisions</dd></div><div><dt>Screens</dt><dd>Seven, linked as a prototype</dd></div><div><dt>Tools</dt><dd>Figma, with AI help from Claude</dd></div><div><dt>Date</dt><dd>December 2026</dd></div></dl>
+<dl class="in facts"><div><dt>My part</dt><dd>Finding the problems and deciding what to change</dd></div><div><dt>Screens</dt><dd>Seven, linked as a prototype</dd></div><div><dt>Tools</dt><dd>Figma, and Claude (AI) for help</dd></div><div><dt>Date</dt><dd>December 2026</dd></div></dl>
 
 <main>
 <style>
@@ -71,19 +71,19 @@ figcaption{font-size:15px;font-weight:600;margin-bottom:10px}
 @media(max-width:760px){.six{grid-template-columns:minmax(0,1fr)}.six .pin{max-width:300px}.money li{column-gap:12px;grid-template-columns:26px 86px minmax(0,1fr)}.money strong{font-size:22px}}
 </style>
 <section id="problem"><div class="in">
-<div class="lead"><h2>One phone, six amounts of money, and only one is what you pay today</h2>
-<p>I shop in Taiwan as an international student. I can find a product on momo by myself, but I ask a Taiwanese friend to check the discounts and offers. The app is in Chinese, and I found no English option on the screens I checked.</p>
-<p>This is momo’s page for the iPhone 18 Pro, 256 GB, on 23 December 2026.</p></div>
+<div class="lead"><h2>I counted six prices for one phone</h2>
+<p>I’m an international student in Taiwan. Finding a product on momo is easy enough, but the app is in Chinese and I couldn’t find an English option. So for discounts and offers I ask my Taiwanese friend.</p>
+<p>This is the iPhone 18 Pro page on 23 December 2026. There are six amounts of money on it, and you only pay one of them that day.</p></div>
 <div class="six">
 <div class="pin"><button class="shot free" aria-label="Enlarge momo’s product page"><img src="img/old-product.webp" alt="momo’s original product page for the iPhone 18 Pro, with six money amounts marked"></button>
 <i style="left:33%;top:20%">1</i><i style="left:100%;top:58.6%">2</i><i class="pay" style="left:-1.5%;top:74.4%">3</i><i style="left:33%;top:77.6%">4</i><i style="left:-1.5%;top:81.1%">5</i><i style="left:-1.5%;top:86%">6</i></div>
 <ol class="money">
-<li><b>1</b><strong>$888</strong><span>A prize draw for points. You have to register to enter.</span></li>
-<li><b>2</b><strong>$3,900</strong><span>The most you could get from bank and site offers, if you meet the conditions.</span></li>
-<li class="pay"><b>3</b><strong>$43,400</strong><span><strong style="font-size:17px">What you pay today.</strong></span></li>
-<li><b>4</b><strong>$44,900</strong><span>The price before the discount.</span></li>
-<li><b>5</b><strong>$1,500</strong><span>The discount, which is already taken off in the $43,400.</span></li>
-<li><b>6</b><strong>$500</strong><span>Extra money off, but only for moPro members.</span></li>
+<li><b>1</b><strong>$888</strong><span>A prize draw for points. You need to register first.</span></li>
+<li><b>2</b><strong>$3,900</strong><span>The most you can get from bank and site offers, with conditions.</span></li>
+<li class="pay"><b>3</b><strong>$43,400</strong><span><strong style="font-size:17px">This is what you pay.</strong></span></li>
+<li><b>4</b><strong>$44,900</strong><span>The old price.</span></li>
+<li><b>5</b><strong>$1,500</strong><span>The discount. The $43,400 already includes it.</span></li>
+<li><b>6</b><strong>$500</strong><span>Extra discount, only for moPro members.</span></li>
 </ol>
 </div>
 </div></section>
@@ -95,17 +95,17 @@ figcaption{font-size:15px;font-weight:600;margin-bottom:10px}
 @media(max-width:860px){.pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.pair>div{grid-column:1/-1;margin-bottom:6px}}
 </style>
 <section id="changes"><div class="in">
-<h2>What got in the way, and what I changed</h2>
-<article class="pair"><div><h3>Home opens with an ad on top</h3><p>A pop-up covers the screen for a TV and audio promotion that’s already on the page behind it. The customer service character also sits on top of a button.</p><p>The new Home has no pop-up. It shows search first, then eight categories and three deals you can swipe, which don’t move by themselves.</p></div>
+<h2>Where I got stuck, and what I changed</h2>
+<article class="pair"><div><h3>A pop-up as soon as you open it</h3><p>The pop-up is for a TV and audio deal, and the same deal is already on the page behind it. The customer service character also covers one of the buttons.</p><p>I took the pop-up out. Now it’s search, eight categories, and three deals you can swipe. They don’t move on their own.</p></div>
 <figure><figcaption>Before</figcaption><button class="shot" aria-label="Enlarge the original Home screen"><img loading="lazy" src="img/old-home.webp" alt="Original Home screen covered by a red pop-up advert"></button></figure>
 <figure><figcaption>After</figcaption><button class="shot" aria-label="Enlarge the new Home screen"><img loading="lazy" src="img/new-home.webp" alt="New Home screen with search, eight categories and three deals to swipe"></button></figure></article>
-<article class="pair"><div><h3>Search shows the same phone twice</h3><p>The first two results are the same iPhone, and one of them is an ad. The suggested tags above are for phone cases, not phones.</p><p>Now the first results are different storage sizes, the ad is marked and lower down, and the tags fit the search.</p></div>
+<article class="pair"><div><h3>The same phone, twice</h3><p>I searched for iPhone 18 Pro and the first two results were the same phone. One of them was an ad. The tags on top were for phone cases.</p><p>In my version the top results are different storage sizes, the ad is lower and marked, and the tags are about phones.</p></div>
 <figure><figcaption>Before</figcaption><button class="shot" aria-label="Enlarge the original search results"><img loading="lazy" src="img/old-search.webp" alt="Original search results with the same phone shown twice"></button></figure>
 <figure><figcaption>After</figcaption><button class="shot" aria-label="Enlarge the new search results"><img loading="lazy" src="img/new-search.webp" alt="New search results in one column, with price, saving and delivery day"></button></figure></article>
-<article class="pair"><div><h3>The price filter comes after 19 buttons</h3><p>Price is the sixth group in the filter, and I counted at least 16 groups. I didn’t see a way to clear everything or how many products were left.</p><p>Price, brand and rating now come first. “Clear all” is at the top, and the button shows the number of results.</p></div>
+<article class="pair"><div><h3>Too many filters before price</h3><p>There are at least 16 groups in the filter, and price comes after 19 buttons. I also didn’t see a “clear all” or how many products were left.</p><p>I put price, brand and rating first and moved the rest under “More filters”. The button tells you how many results you’ll get.</p></div>
 <figure><figcaption>Before</figcaption><button class="shot" aria-label="Enlarge the original filter"><img loading="lazy" src="img/old-filter.webp" alt="Original filter with 19 buttons above the price fields"></button></figure>
 <figure><figcaption>After</figcaption><button class="shot" aria-label="Enlarge the new filter"><img loading="lazy" src="img/new-filter.webp" alt="New filter starting with price, brand and rating"></button></figure></article>
-<article class="pair"><div><h3>The clear price is hidden in the cart</h3><p>On the product page, a delivery bar covers part of the offers. I only found a simple breakdown of the price after adding the phone to the cart.</p><p>The breakdown is now on the product page. Below it, each offer says how much it’s worth and what you need to get it.</p></div>
+<article class="pair"><div><h3>The price breakdown is only in the cart</h3><p>On the product page, the orange delivery bar covers some of the offers. I only found a proper price breakdown after adding the phone to the cart.</p><p>I moved the breakdown to the product page. The offers are in a list below it, with how much you get and what you need for it.</p></div>
 <figure><figcaption>Before</figcaption><button class="shot" aria-label="Enlarge the original product page"><img loading="lazy" src="img/old-product.webp" alt="Original product page with an orange delivery bar over the offers"></button></figure>
 <figure><figcaption>After</figcaption><button class="shot" aria-label="Enlarge the new product page"><img loading="lazy" src="img/new-product.webp" alt="New product page with price details and a list of available offers"></button></figure></article>
 </div></section>
@@ -121,11 +121,11 @@ figcaption{font-size:15px;font-weight:600;margin-bottom:10px}
 @media(max-width:860px){.deal{grid-template-columns:minmax(0,1fr)}.deal>button{max-width:340px}}
 </style>
 <section id="reward"><div class="in deal">
-<div><h2>A reward isn’t a discount, so the screen says when you get the money</h2>
-<p>Bank offers were the hardest part to understand. You pay the full price now, and the bank reward comes back later. momo shows this in small banners that you swipe sideways.</p>
-<p>On the new screen, you choose your card and see the sum. This is the example for E.SUN Bank, paying by instalments:</p>
-<dl class="sum"><div><dt>Price you pay <b>$43,400</b></dt></div><div><dt>Reward you get later <b>−$1,500</b></dt></div><div class="big"><dt>Cost after reward <b>$41,900</b></dt></div></dl>
-<figure><figcaption>The same offers in the original app</figcaption><button class="shot free" aria-label="Enlarge the original bank offers"><img loading="lazy" src="img/old-bank.webp" alt="Original offer banners in Chinese, including E.SUN Bank and Cathay United Bank"></button></figure></div>
+<div><h2>The bank offers confused me the most</h2>
+<p>With a bank offer you still pay the full price, and the bank gives you some of it back later. On momo this is in small banners that you swipe through, all in Chinese.</p>
+<p>So I made a separate screen. You pick your card and it does the maths. This is E.SUN Bank with instalments:</p>
+<dl class="sum"><div><dt>You pay now <b>$43,400</b></dt></div><div><dt>You get back later <b>−$1,500</b></dt></div><div class="big"><dt>So it costs you <b>$41,900</b></dt></div></dl>
+<figure><figcaption>The same offers on momo</figcaption><button class="shot free" aria-label="Enlarge the original bank offers"><img loading="lazy" src="img/old-bank.webp" alt="Original offer banners in Chinese, including E.SUN Bank and Cathay United Bank"></button></figure></div>
 <button class="shot free" aria-label="Enlarge the new bank rewards screen"><img loading="lazy" src="img/new-bank.webp" alt="New bank rewards screen with three cards, the cost after reward and four steps"></button>
 </div></section>
 
@@ -136,14 +136,14 @@ figcaption{font-size:15px;font-weight:600;margin-bottom:10px}
 @media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}}
 </style>
 <section id="feedback"><div class="in">
-<div class="lead"><h2>One comment moved the language setting</h2>
-<p>I showed the screens to a Taiwanese friend. He said they were clear and neat, and suggested giving settings its own place in the top right corner, with the language option inside.</p>
-<p>He was right. In my version, settings was halfway down a long page, and someone who can’t read the app needs that option first.</p></div>
+<div class="lead"><h2>What my friend said</h2>
+<p>I showed the screens to my Taiwanese friend. He said they were clear and neat, but the language setting would be better in a separate settings page at the top right.</p>
+<p>He was right. I had put it in the middle of a long page. If you can’t read the app, that’s the first thing you need.</p></div>
 <div class="steps">
-<figure><figcaption>Original app</figcaption><button class="shot" aria-label="Enlarge the original Account screen"><img loading="lazy" src="img/old-account.webp" alt="Original Account screen in Chinese"></button><p>I found no language option on the Account pages.</p></figure>
-<figure><figcaption>My first version</figcaption><button class="shot" aria-label="Enlarge my first Account screen"><img loading="lazy" src="img/first-account.webp" alt="First new Account screen with a Settings group in the middle"></button><p>Language is there, but in the middle of the page.</p></figure>
-<figure><figcaption>After the feedback</figcaption><button class="shot" aria-label="Enlarge the final Account screen"><img loading="lazy" src="img/new-account.webp" alt="Final Account screen with a settings icon at the top right"></button><p>A settings icon sits at the top right.</p></figure>
-<figure><figcaption>The new Settings screen</figcaption><button class="shot" aria-label="Enlarge the Settings screen"><img loading="lazy" src="img/new-settings.webp" alt="Settings screen with Language in English and Chinese as the first option"></button><p>Language comes first, written in both languages.</p></figure>
+<figure><figcaption>Original app</figcaption><button class="shot" aria-label="Enlarge the original Account screen"><img loading="lazy" src="img/old-account.webp" alt="Original Account screen in Chinese"></button><p>I couldn’t find a language option here.</p></figure>
+<figure><figcaption>My first version</figcaption><button class="shot" aria-label="Enlarge my first Account screen"><img loading="lazy" src="img/first-account.webp" alt="First new Account screen with a Settings group in the middle"></button><p>It’s there, but you have to scroll to it.</p></figure>
+<figure><figcaption>After the feedback</figcaption><button class="shot" aria-label="Enlarge the final Account screen"><img loading="lazy" src="img/new-account.webp" alt="Final Account screen with a settings icon at the top right"></button><p>Settings icon at the top right.</p></figure>
+<figure><figcaption>The new Settings screen</figcaption><button class="shot" aria-label="Enlarge the Settings screen"><img loading="lazy" src="img/new-settings.webp" alt="Settings screen with Language in English and Chinese as the first option"></button><p>Language is the first thing, in both languages.</p></figure>
 </div></div></section>
 
 <style>
@@ -157,14 +157,14 @@ dialog button{position:sticky;top:0;z-index:1;display:block;width:100%;min-heigh
 </style>
 <section id="next"><div class="in cols">
 <div><h2>What I learned</h2><ul>
-<li>Words about money need checking. An early draft said “Up to $3,900 off”. That was wrong, because the bank part is a reward that comes back later.</li>
-<li>Having a feature isn’t enough. The language option was already in my design, but it was in the wrong place.</li></ul></div>
-<div><h2>What’s next</h2><p>So far, one person has looked at the screens, and nobody has used them for a real task. Next, I’ll ask international students to do the same five tasks in momo and in this design, then compare how long they take and what they get wrong.</p></div>
-<div><h2>How I made it</h2><p>I chose the problem, took the screenshots, checked prices and offers with my friend, and decided what to change. Claude, an AI assistant, helped me review the app, draw the screens in Figma and build this page.</p></div>
-<div><h2>What’s real and what’s sample</h2><p>The iPhone 256 GB price and its offers are from momo on 23 December 2026. The jacket, the charger, the 512 GB and 1 TB prices, the filter counts and some review numbers are samples.</p></div>
+<li>Be careful with words about money. My first version said “Up to $3,900 off”, and that was wrong, because the bank part comes back later.</li>
+<li>It’s not enough to add something, people have to find it. I had the language option, just in the wrong place.</li></ul></div>
+<div><h2>What’s next</h2><p>Only my friend has seen the screens so far, and he didn’t try to use them. Next I want to give a few international students the same five tasks on momo and on my version, and see where they get stuck.</p></div>
+<div><h2>How I made it</h2><p>I took the screenshots, checked the prices and offers with my friend, and chose what to fix. The screens are in Figma. I used Claude (AI) to help review the app, draw the screens and build this page.</p></div>
+<div><h2>What’s real here</h2><p>The iPhone 256 GB price and offers are from momo on 23 December 2026. The jacket, the charger, the 512 GB and 1 TB prices, the filter counts and some review numbers are samples.</p></div>
 </div></section>
 </main>
-<footer><div class="in"><p>momo’s name, screenshots and product photos belong to their owners and are shown here only to explain the project. Icons are from Phosphor. Prices are in New Taiwan dollars.</p><p>Bolla Sai Krishna Reddy, December 2026</p></div></footer>
+<footer><div class="in"><p>The momo name, screenshots and product photos belong to their owners. Icons are from Phosphor. Prices are in NT$.</p><p>Bolla Sai Krishna Reddy, December 2026</p></div></footer>
 <dialog id="zoom" aria-label="Larger picture"><div class="box"><button type="button">Close</button><img alt=""></div></dialog>
 <script>
 {
