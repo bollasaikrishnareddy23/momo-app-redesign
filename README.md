@@ -1,47 +1,43 @@
 # momo app redesign
 
-A UI/UX case study about making the real price clear in momo, a Taiwanese shopping app.
+I'm an international student in Taiwan and I shop on momo. Finding a product is easy enough. The hard part is the price. The app is in Chinese, with lots of discounts and bank offers, so I usually ask my Taiwanese friend to check what I'll really pay.
 
-**[Read the full case study](https://bollasaikrishnareddy23.github.io/momo-app-redesign/)**
+So I tried redesigning it. This is my own concept project, momo has nothing to do with it.
 
-> This is a concept project. It wasn't made for momo and isn't connected to the company.
+Full case study: https://bollasaikrishnareddy23.github.io/momo-app-redesign/
 
-## The problem
+## What I found
 
-I shop in Taiwan as an international student. I can find a product on momo by myself, but I ask a Taiwanese friend to check the discounts and offers.
+I checked the iPhone 18 Pro page on 23 December 2026 and counted six different amounts of money. Only $43,400 is what you pay that day. The others are the old price, the discount, a prize draw, a member offer and the most you can get from bank and site offers.
 
-On 23 December 2026, momo's page for one iPhone showed six amounts of money. Only one of them, $43,400, was the price you pay that day.
+I also got stuck in a few other places:
+
+- a pop-up covers the home screen when you open the app
+- in the filter, price comes after 19 other buttons
+- I couldn't find any option to change the language
 
 ## Before and after
 
-| | Before | After |
+| Screen | momo | My version |
 |---|---|---|
-| **Product page**<br>The price breakdown was only in the cart. Now it's on the product page, with a list of offers and what you need to get each one. | <img src="img/old-product.webp" width="220" alt="Original momo product page with many offers"> | <img src="img/new-product.webp" width="220" alt="New product page with price details and available offers"> |
-| **Home**<br>A pop-up covered the screen. Now there are eight categories and three deals you can swipe. | <img src="img/old-home.webp" width="220" alt="Original Home screen covered by a pop-up"> | <img src="img/new-home.webp" width="220" alt="New Home screen with categories and deals"> |
-| **Filter**<br>Price came after 19 buttons. Now price, brand and rating come first. | <img src="img/old-filter.webp" width="220" alt="Original filter screen"> | <img src="img/new-filter.webp" width="220" alt="New filter screen starting with price"> |
+| Home | <img src="img/old-home.webp" width="220" alt="momo home screen with a pop-up"> | <img src="img/new-home.webp" width="220" alt="My home screen"> |
+| Filter | <img src="img/old-filter.webp" width="220" alt="momo filter screen"> | <img src="img/new-filter.webp" width="220" alt="My filter screen"> |
+| Product | <img src="img/old-product.webp" width="220" alt="momo product page"> | <img src="img/new-product.webp" width="220" alt="My product page"> |
 
-## The key screen
+I also added a screen for bank rewards. With an E.SUN Bank card and instalments, you pay $43,400 now and get $1,500 back later, so it really costs $41,900. I wanted both numbers there, because the reward doesn't come off when you pay.
 
-A bank reward isn't a discount: you pay the full price now and get the reward back later. The new screen shows both amounts. With an E.SUN Bank card and instalments, you pay $43,400 and get $1,500 back later, so the final cost is $41,900.
+<img src="img/new-bank.webp" width="260" alt="My bank rewards screen">
 
-<img src="img/new-bank.webp" width="260" alt="New bank rewards screen showing the cost after reward">
+## Feedback
 
-## Feedback so far
+I showed the screens to my Taiwanese friend. He said they were clear and neat, but the language setting would be better in a separate settings page at the top right. So I moved it.
 
-A Taiwanese friend looked at the screens. He found them clear and neat, and suggested giving settings its own place at the top right, with the language option inside. I made that change.
+I haven't tested it with users yet. The plan is in [test-plan.md](test-plan.md).
 
-Nobody has used the design for a real task yet. The [test plan](test-plan.md) is ready for that.
+## How I made it
 
-## How it was made
+I made the screens in Figma. I used Claude (AI) to help review the app, draw the screens and build the case study page. I chose what to fix, and checked the prices and offers with my friend.
 
-- **My part:** choosing the problem, taking the screenshots, checking prices and offers, and deciding what to change
-- **Tools:** Figma, with help from Claude, an AI assistant, to review the app, draw the screens and build the case study page
-- **Icons:** [Phosphor](https://phosphoricons.com)
+Prices are in NT$. The iPhone 256 GB price and offers are real, the other products and numbers are samples. Icons are from [Phosphor](https://phosphoricons.com). The momo name, screenshots and product photos belong to their owners.
 
-Prices are in New Taiwan dollars. The iPhone 256 GB price and its offers are from momo on 23 December 2026. Other products, prices and counts are samples.
-
-momo's name, screenshots and product photos belong to their owners and are shown here only to explain the project.
-
-## Contact
-
-Bolla Sai Krishna Reddy: [LinkedIn](https://www.linkedin.com/in/bolla-sai-krishna-reddy-b20866193)
+Bolla Sai Krishna Reddy, [LinkedIn](https://www.linkedin.com/in/bolla-sai-krishna-reddy-b20866193)
